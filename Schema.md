@@ -39,7 +39,8 @@
 | Column Name   | Data Type     | Details |
 | ------------- |:-------------:| -------:|
 |id | integer | not null, primary key|
-| order_no | integer | not null|
+| event_id | integer | not null, indexed |
+| order_no | integer | not null, indexed, unique |
 | purchase_date | date | not null|
 | purchase_price | money | not null|
-| confirmation_code | string | not null |
+| confirmation_code | string | not null, indexed, unique|
