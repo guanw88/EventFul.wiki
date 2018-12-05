@@ -42,3 +42,4 @@
 | order_no | integer | not null|
 | purchase_date | date | not null|
 | purchase_price | money | not null|
+| confirmation_code | string | not null |
