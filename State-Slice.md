@@ -1,41 +1,56 @@
 ```js
 {
   entities: {
-    chirps: {
+    events: {
       1: {
         id: 1,
-        body: "bluebirds like blueberries",
-        authorId: 11,
-        likerIds: [11, 25]
+        date: 2019-01-01
+        eventName: "New Year's Party at App Academy",
+        startTime: 13:00,
+        endTime: 19:00,
+        address: "123 Main Street",
+        city: "San Francisco", 
+        state: "CA", 
+        zip: "12345",
+        description: "Join us at App Academy to celebrate the New Year!",
+        image_url: "http://test.com/image.png",
+        private_event_yn: true
       },
       2: {
-        id: 2,
-        body: "bluebirds also like blue potatoes",
-        authorId: 25,
-        likerIds: []
+        ...
       },
       3: {
-        id: 3,
-        body: "bluebirds are more like fruit",
-        authorId: 11,
-        likerIds: [25]
+        ...
       }
     },
+    tickets: {
+      840: { 
+        id: 840, 
+        ticket_type: "VIP",
+        order_no: 20190101238458,
+        purchase_date: 2018-11-23,
+        purchase_price: 20.00, 
+        confirmation_code: AJFLKAJSD
+      }
+    }
     users: {
       11: {
         id: 11,
-        username: "blue_macaw",
-        authoredChirpIds: [1, 3],
-        likedChirpIds: [1],
-        
+        username: "eventgoer1029",
+        email: "fakeemail@gmail.com"
       },
       25: {
-        id: 25,
-        username: "blue_toucan",
-        authoredChirpIds: [2],
-        likedChirpIds: [1, 3],
-        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+        ...
       }
+    },
+    currentUserPurchases: {
+       11 (user_id): [7, 142, 4123] (ticket_ids)
+    },
+    currentUserAttendedEvents: {
+       11 (user_id): [7, 13, 63] (event_ids)
+    },
+    currentUserBookmarks: {
+       11 (user_id): [5,123,53] (event_ids)
     }
   },
   ui: {
@@ -43,7 +58,8 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
+    eventForm: ["Description cannot be blank", Invalid date],
+    purchaseForm: ["Sorry, only two tickets are left."]
   },
   session: { currentUserId: 25 }
 }
