@@ -3,8 +3,8 @@
 [MVP](https://github.com/guanw88/FullStackProject/wiki/MVP)<br/>
 [Schema](https://github.com/guanw88/FullStackProject/wiki/Schema)<br/>
 [Sample State](https://github.com/guanw88/FullStackProject/wiki/Sample-State)<br/>
-Frontend Routes/Components<br/>
-Backend Routes<br/>
+[Frontend Routes/Components](https://github.com/guanw88/FullStackProject/wiki/Frontend-Routes)<br/>
+[Backend Routes](https://github.com/guanw88/FullStackProject/wiki/Backend-Routes)<br/>
 
 
 ---
