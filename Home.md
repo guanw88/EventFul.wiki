@@ -1,10 +1,10 @@
 ## Design Documents for George's Eventbrite Clone (aA Full Stack; name TBD)
 
-MVP . 
-[Schema](https://github.com/guanw88/FullStackProject/wiki/Schema) . 
-[Sample State](https://github.com/guanw88/FullStackProject/wiki/Sample-State) . 
-Frontend Routes/Components . 
-Backend Routes . 
+MVP<br/>
+[Schema](https://github.com/guanw88/FullStackProject/wiki/Schema)<br/>
+[Sample State](https://github.com/guanw88/FullStackProject/wiki/Sample-State)<br/>
+Frontend Routes/Components<br/>
+Backend Routes<br/>
 
 
 ---
