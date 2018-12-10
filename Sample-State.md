@@ -37,6 +37,8 @@
       11: {
         id: 11,
         username: "eventgoer1029",
+        firstName: "John", 
+        lastName: "Doe",
         email: "fakeemail@gmail.com"
       },
       25: {
