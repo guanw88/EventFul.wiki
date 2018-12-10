@@ -26,7 +26,7 @@ Events, Registration / Tickets, Categories, Bookmark Events
 | address | string | not null|
 | city | string | not null|
 | state | string | not null, custom validation for only valid states|
-| zip5 | string | not null, custom validation for only valid zips |
+| zip | string | not null, custom validation for only valid zips |
 | description | text | not null|
 | image_url | string | optional |
 | private_event_yn | boolean | not null, inclusion: true, false |
