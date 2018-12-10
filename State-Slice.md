@@ -58,7 +58,7 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    eventForm: ["Description cannot be blank", Invalid date],
+    eventForm: ["Description cannot be blank", "Invalid date"],
     purchaseForm: ["Sorry, only two tickets are left."]
   },
   session: { currentUserId: 11 }
