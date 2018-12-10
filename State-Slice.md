@@ -44,13 +44,13 @@
       }
     },
     currentUserPurchases: {
-       11 (user_id): [7, 142, 4123] (ticket_ids)
+       11: [7, 142, 4123] (user_id: ticket_ids)
     },
     currentUserAttendedEvents: {
-       11 (user_id): [7, 13, 63] (event_ids)
+       11: [7, 13, 63] (user_id: event_ids)
     },
     currentUserBookmarks: {
-       11 (user_id): [5,123,53] (event_ids)
+       11: [5,123,53] (user_id: event_ids)
     }
   },
   ui: {
@@ -61,6 +61,6 @@
     eventForm: ["Description cannot be blank", Invalid date],
     purchaseForm: ["Sorry, only two tickets are left."]
   },
-  session: { currentUserId: 25 }
+  session: { currentUserId: 11 }
 }
 ```js
