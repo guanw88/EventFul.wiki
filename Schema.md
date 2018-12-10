@@ -1,4 +1,7 @@
 # Database Schema
+Needs to be able to handle: 
+Events, Registration / Tickets, Categories, Bookmark Events
+
 ## Users 
 | Column Name   | Data Type     | Details |
 | ------------- |:-------------:| -------:|
