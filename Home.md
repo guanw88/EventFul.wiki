@@ -1,6 +1,6 @@
-## Design Documents for George's Eventbrite Clone (aA Full Stack; name TBD)
+## Design Documents for EventFul (George's Eventbrite Clone)
 
-Welcome to George's Eventbrite Clone! Please visit the links below to check out the design documents. The link to the live site is coming soon!
+Welcome to EventFul! Please visit the links below to check out the design documents. The link to the live site is coming soon!
 
 * [MVP](https://github.com/guanw88/FullStackProject/wiki/MVP)<br/>
 * [Schema](https://github.com/guanw88/FullStackProject/wiki/Schema)<br/>
