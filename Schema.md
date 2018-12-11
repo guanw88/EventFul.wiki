@@ -23,6 +23,7 @@ Events, Registration / Tickets, Categories, Bookmark Events
 | event_name | string | not null |
 | category_id | integer | not null, foreign key on category.id|
 | organizer_id | integer | not null, foreign key on user.id|
+| num_tickets_available | integer | not null|
 | start_datetime | datetime | not null|
 | end_datetime | datetime | not null|
 | address | string | not null|
@@ -39,7 +40,6 @@ Events, Registration / Tickets, Categories, Bookmark Events
 |id | integer | not null, primary key|
 | event_id | integer | not null, indexed |
 | purchaser_id | integer | not null, indexed, foreign key on user.id |
-| ticket_type | string | not null|
 | order_no | integer | not null, indexed, unique |
 | purchase_date | date | not null|
 | purchase_price | money | not null|
