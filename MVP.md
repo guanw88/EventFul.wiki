@@ -6,7 +6,7 @@ NameTBD, an Eventbrite clone, is a ticketing application that allows event organ
 * Users can't use certain features without logging in (creating events, purchasing tickets, bookmarking events)
 * Style page and seed database with test users
 ### 2. Hosting on Heroku (12/13/2018)
-### 3. Events (CRUD) (12/16/2018, 2 days)
+### 3. Events (CRUD Feature) (12/16/2018, 2 days)
 * Logged in users can create, update, and delete events (organizers only)
 * Users can view events
 * Logged in users can edit existing events
