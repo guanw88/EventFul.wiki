@@ -28,8 +28,8 @@
 
 ### ```Categories```  
 - ```POST /api/categories``` - add a category to an event  
-- ```DELETE /api/categories``` - remove a category from an event  
+- ```DELETE /api/categories/:id``` - remove a category from an event  
 
 ### ```Bookmarks```  
 - ```POST /api/bookmarks``` - create a bookmark  
-- ```DELETE /api/bookmarks``` - delete a bookmark  
+- ```DELETE /api/bookmarks/:id``` - delete a bookmark  
