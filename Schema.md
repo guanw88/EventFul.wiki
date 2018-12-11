@@ -45,13 +45,6 @@ Events, Registration / Tickets, Categories, Bookmark Events
 | purchase_price | money | not null|
 | confirmation_code | string | not null, indexed, unique|
 
-## EventAvailability (Joins Table to Track Ticket Availability)
-| Column Name   | Data Type     | Details |
-| ------------- |:-------------:| -------:|
-|id | integer | not null, primary key|
-| event_id | integer | not null, indexed|
-| ticket_id | integer | not null, indexed|
-
 ## Categories
 | Column Name   | Data Type     | Details |
 | ------------- |:-------------:| -------:|
