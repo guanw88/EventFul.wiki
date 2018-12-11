@@ -38,18 +38,12 @@ Events, Registration / Tickets, Categories, Bookmark Events
 | ------------- |:-------------:| -------:|
 |id | integer | not null, primary key|
 | event_id | integer | not null, indexed |
+| purchaser_id | integer | not null, indexed, foreign key on user.id |
 | ticket_type | string | not null|
 | order_no | integer | not null, indexed, unique |
 | purchase_date | date | not null|
 | purchase_price | money | not null|
 | confirmation_code | string | not null, indexed, unique|
-
-## Purchases (Joins Table to Track User Purchases)
-| Column Name   | Data Type     | Details |
-| ------------- |:-------------:| -------:|
-|id | integer | not null, primary key|
-| user_id | integer | not null, indexed |
-| ticket_id | integer | not null, indexed |
 
 ## EventAvailability (Joins Table to Track Ticket Availability)
 | Column Name   | Data Type     | Details |
