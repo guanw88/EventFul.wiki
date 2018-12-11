@@ -5,7 +5,7 @@
 [Sample State](https://github.com/guanw88/FullStackProject/wiki/Sample-State)<br/>
 [Frontend Routes/Components](https://github.com/guanw88/FullStackProject/wiki/Frontend-Routes)<br/>
 [Backend Routes](https://github.com/guanw88/FullStackProject/wiki/Backend-Routes)<br/>
-
+Link to Live Site - Coming Soon!
 
 ---
 ### Notes for George:
