@@ -27,11 +27,10 @@
     tickets: {
       840: { 
         id: 840, 
-        ticket_type: "VIP",
-        order_no: 20190101238458,
-        purchase_date: 2018-11-23,
-        purchase_price: 20.00, 
-        confirmation_code: AJFLKAJSD
+        orderNo: 20190101238458,
+        purchaseDate: 2018-11-23,
+        purchasePrice: 20.00, 
+        confirmationCode: AJFLKAJSD
       }
     }
     users: {
@@ -46,10 +45,10 @@
         ...
       }
     },
-    currentUserPurchases: {
-       11: [7, 142, 4123] (user_id: ticket_ids)
+    currentEventCategories: {
+       1: [6, 12] (eventId: categoryIds)
     },
-    currentUserAttendedEvents: {
+    currentUserPurchases: {
        11: [7, 13, 63] (user_id: event_ids)
     },
     currentUserBookmarks: {
