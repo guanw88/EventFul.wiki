@@ -1,6 +1,6 @@
 ## Design Documents for EventFul (George's Eventbrite Clone)
 
-Welcome to EventFul! Please visit the links below to check out the design documents. The link to the live site is coming soon!
+Welcome to EventFul! Please visit the links below to check out the design documents. 
 
 * [Link to Live Site](https://eventfullapp.herokuapp.com)<br/>
 * [MVP](https://github.com/guanw88/FullStackProject/wiki/MVP)<br/>
