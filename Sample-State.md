@@ -12,9 +12,10 @@
         city: "San Francisco", 
         state: "CA", 
         zip: "12345",
+        numTicketsAvailable: 100,
         description: "Join us at App Academy to celebrate the New Year!",
-        image_url: "http://test.com/image.png",
-        private_event_yn: true
+        imageUrl: "http://test.com/image.png",
+        privateEventYN: true
       },
       2: {
         ...
