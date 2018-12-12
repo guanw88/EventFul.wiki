@@ -24,3 +24,6 @@ To Do List:
 - [ ] Add regex validators for login info
 - [ ] Add better error messages for errors
 - [ ] Improve styling of error messages and input forms
+
+### Users 
+- [ ] Create user show page where people can update their first name, last name, email
