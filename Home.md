@@ -21,3 +21,4 @@ To Do List:
 - [ ] Simulate typing input on demo login form
 - [ ] Add regex validators for login info
 - [ ] Add better error messages for errors
+- [ ] Improve styling of error messages and input forms
