@@ -17,3 +17,4 @@ See https://emojipedia.org/admission-tickets/ for favicon/logos
 To Do List:
 - [ ] Fix mobile styling of login/signup pages
 - [ ] Simulate typing input on demo login form
+- [ ] Add regex validators for login info
