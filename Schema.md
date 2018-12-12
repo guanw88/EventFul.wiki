@@ -19,7 +19,7 @@ Events, Registration / Tickets, Categories, Bookmark Events
 | Column Name   | Data Type     | Details |
 | ------------- |:-------------:| -------:|
 | id | integer | not null, primary key|
-| date | date | not null, indexed|
+| event_date | date | not null, indexed|
 | event_name | string | not null |
 | category_id | integer | not null, foreign key on category.id|
 | organizer_id | integer | not null, foreign key on user.id|
