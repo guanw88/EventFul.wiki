@@ -15,5 +15,5 @@ Welcome to EventFul! Please visit the links below to check out the design docume
 See https://emojipedia.org/admission-tickets/ for favicon/logos
 
 To Do List:
-[] Fix mobile styling of login/signup pages
-[] Simulate typing input on demo login form
+- [ ] Fix mobile styling of login/signup pages
+- [ ] Simulate typing input on demo login form
