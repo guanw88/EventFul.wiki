@@ -15,7 +15,8 @@
         numTicketsAvailable: 100,
         description: "Join us at App Academy to celebrate the New Year!",
         imageUrl: "http://test.com/image.png",
-        privateEventYN: true
+        privateEventYN: true,
+        categories: ["Concert", "Free"]
       },
       2: {
         ...
@@ -44,9 +45,6 @@
       25: {
         ...
       }
-    },
-    currentEventCategories: {
-       1: [6, 12] (eventId: categoryIds)
     },
     currentUserPurchases: {
        11: [7, 13, 63] (user_id: event_ids)
