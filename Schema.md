@@ -5,61 +5,61 @@ Events, Registration / Tickets, Categories, Bookmark Events
 ## Users 
 | Column Name   | Data Type     | Details |
 | ------------- |:-------------:| :-------:|
-| id | integer | not null, primary key |
-| username | string | not null, indexed, unique|
-| email | string      | not null, indexed, unique |
-| first_name | string | not null|
-| last_name | string | not null|
-| password_digest | string | not null |
-| session_token | string | not null, indexed, unique |
-| created_at | datetime | not null |
-| updated_at | datetime | not null |
+| `id` | integer | not null, primary key |
+| `username` | string | not null, indexed, unique|
+| `email` | string      | not null, indexed, unique |
+| `first_name` | string | not null|
+| `last_name` | string | not null|
+| `password_digest` | string | not null |
+| `session_token` | string | not null, indexed, unique |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
 
 ## Events 
 | Column Name   | Data Type     | Details |
 | ------------- |:-------------:| -------:|
-| id | integer | not null, primary key|
-| event_date | date | not null, indexed|
-| event_name | string | not null |
-| organizer_id | integer | not null, foreign key on user.id|
-| num_tickets_available | integer | not null|
-| start_datetime | datetime | not null|
-| end_datetime | datetime | not null|
-| address | string | not null|
-| city | string | not null|
-| state | string | not null, custom validation for only valid states|
-| zip | string | not null, custom validation for only valid zips |
-| description | text | not null|
-| image_url | string | optional |
-| private_event_yn | boolean | not null, inclusion: true, false |
+| `id` | integer | not null, primary key|
+| `event_date` | date | not null, indexed|
+| `event_name` | string | not null |
+| `organizer_id` | integer | not null, foreign key on user.id|
+| `num_tickets_available` | integer | not null|
+| `start_datetime` | datetime | not null|
+| `end_datetime` | datetime | not null|
+| `address` | string | not null|
+| `city` | string` | not null|
+| `state` | string` | not null, custom validation for only valid states|
+| `zip` | string` | not null, custom validation for only valid zips |
+| `description` | text | not null|
+| `image_url` | string | optional |
+| `private_event_yn` | boolean | not null, inclusion: true, false |
 
 ## Tickets
 | Column Name   | Data Type     | Details |
 | ------------- |:-------------:| -------:|
-|id | integer | not null, primary key|
-| event_id | integer | not null, indexed |
-| purchaser_id | integer | not null, indexed, foreign key on user.id |
-| order_no | integer | not null, indexed, unique |
-| purchase_date | date | not null|
-| purchase_price | money | not null|
-| confirmation_code | string | not null, indexed, unique|
+| `id` | integer | not null, primary key|
+| `event_id` | integer | not null, indexed |
+| `purchaser_id` | integer | not null, indexed, foreign key on user.id |
+| `order_no` | integer | not null, indexed, unique |
+| `purchase_date` | date | not null|
+| `purchase_price` | money | not null|
+| `confirmation_code` | string | not null, indexed, unique|
 
 ## Categories
 | Column Name   | Data Type     | Details |
 | ------------- |:-------------:| -------:|
-|id | integer | not null, primary key|
-|category_name | string | not null|
+| `id` | integer | not null, primary key|
+| `category_name` | string | not null|
 
 ## EventCategories (Joins Table to Track Ticket Categories)
 | Column Name   | Data Type     | Details |
 | ------------- |:-------------:| -------:|
 |id | integer | not null, primary key|
-| event_id | integer | not null, indexed|
-| category_id | integer | not null, indexed|
+| `event_id` | integer | not null, indexed|
+| `category_id` | integer | not null, indexed|
 
 ## Bookmarks (Joins Table to Track Bookmarked Events)
 | Column Name   | Data Type     | Details |
 | ------------- |:-------------:| -------:|
-|id | integer | not null, primary key|
-| user_id | integer | not null, indexed|
-| event_id | integer | not null, indexed|
+| `id` | integer | not null, primary key|
+| `user_id` | integer | not null, indexed|
+| `event_id` | integer | not null, indexed|
