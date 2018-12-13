@@ -21,7 +21,6 @@ Events, Registration / Tickets, Categories, Bookmark Events
 | id | integer | not null, primary key|
 | event_date | date | not null, indexed|
 | event_name | string | not null |
-| category_id | integer | not null, foreign key on category.id|
 | organizer_id | integer | not null, foreign key on user.id|
 | num_tickets_available | integer | not null|
 | start_datetime | datetime | not null|
