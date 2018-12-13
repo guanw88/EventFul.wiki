@@ -73,4 +73,3 @@
   },
   session: { currentUserId: 11 }
 }
-```js
