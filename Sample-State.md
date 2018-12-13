@@ -47,10 +47,20 @@
       }
     },
     currentUserPurchases: {
-       11: [7, 13, 63] (user_id: event_ids)
+       11: {
+         id: 11,
+         userId: 5,
+         ticketId: 18
+       },
+       ...
     },
     currentUserBookmarks: {
-       11: [5,123,53] (user_id: event_ids)
+       8: {
+         id: 8,
+         userId: 5,
+         eventId: 18
+       },
+       ...
     }
   },
   ui: {
