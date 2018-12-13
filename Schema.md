@@ -53,7 +53,7 @@ Events, Registration / Tickets, Categories, Bookmark Events
 ## EventCategories (Joins Table to Track Ticket Categories)
 | Column Name   | Data Type     | Details |
 | ------------- |:-------------:| -------:|
-|id | integer | not null, primary key|
+| `id` | integer | not null, primary key|
 | `event_id` | integer | not null, indexed|
 | `category_id` | integer | not null, indexed|
 
